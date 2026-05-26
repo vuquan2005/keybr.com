@@ -1106,6 +1106,21 @@ export class Layout implements XEnumItem {
       Geometry.MATRIX,
     ),
   );
+  static readonly VI_VN = new Layout(
+    /* id= */ "vi-vn",
+    /* xid= */ 0xbc,
+    /* name= */ "{VN}",
+    /* family= */ "qwerty",
+    /* language= */ Language.VI,
+    /* emulate= */ false,
+    /* geometries= */ new Enum(
+      Geometry.ANSI_101,
+      Geometry.ANSI_101_FULL,
+      Geometry.ISO_102,
+      Geometry.ISO_102_FULL,
+      Geometry.MATRIX,
+    ),
+  );
   static readonly EN_GALLIUM = new Layout(
     /* id= */ "en-gallium",
     /* xid= */ 0xa1,
@@ -1462,6 +1477,7 @@ export class Layout implements XEnumItem {
     Layout.TH_PAT,
     Layout.TH_MAN,
     Layout.RO_RO,
+    Layout.VI_VN,
   );
 
   static findLayout(localeId: string): Layout | null {
